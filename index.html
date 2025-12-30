@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editkaro.in | Premium Video Editing Agency</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">EDIT<span>KARO</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>We Edit. You <span>Grow.</span></h1>
+            <p>Transforming raw footage into social media masterpieces.</p>
+            <a href="#portfolio" class="btn">View Our Work</a>
+        </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+        <h2 class="section-title">Our Work</h2>
+        
+        <div class="filter-container">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="short-form">Short-Form</button>
+            <button class="filter-btn" data-filter="long-form">Long-Form</button>
+            <button class="filter-btn" data-filter="gaming">Gaming/Anime</button>
+            <button class="filter-btn" data-filter="ads">Ads/E-com</button>
+        </div>
+
+        <div class="video-grid">
+            <div class="video-item" data-category="short-form">
+                <div class="video-placeholder">
+                    <i class="fas fa-play"></i>
+                    <p>Instagram Reel Edit</p>
+                </div>
+                <div class="video-overlay">Short-Form Video</div>
+            </div>
+
+            <div class="video-item" data-category="gaming">
+                <div class="video-placeholder">
+                    <i class="fas fa-gamepad"></i>
+                    <p>Gaming Montage</p>
+                </div>
+                <div class="video-overlay">Gaming/Anime</div>
+            </div>
+
+            <div class="video-item" data-category="long-form">
+                <div class="video-placeholder">
+                    <i class="fas fa-film"></i>
+                    <p>Documentary Style</p>
+                </div>
+                <div class="video-overlay">Long-Form</div>
+            </div>
+
+            <div class="video-item" data-category="ads">
+                <div class="video-placeholder">
+                    <i class="fas fa-ad"></i>
+                    <p>eCommerce Ad</p>
+                </div>
+                <div class="video-overlay">Ads & E-com</div>
+            </div>
+            
+            </div>
+    </section>
+
+    <footer id="contact">
+        <h2>Ready to level up your content?</h2>
+        <p>Email us at: <a href="mailto:hello@editkaro.in">hello@editkaro.in</a></p>
+        <div class="social-icons">
+            <a href="#"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-youtube"></i></a>
+            <a href="#"><i class="fab fa-linkedin"></i></a>
+        </div>
+        <p class="copyright">&copy; 2024 Editkaro.in. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
